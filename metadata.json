@@ -1,0 +1,5 @@
+{
+  "name": "Interactive HTML Tag Trainer",
+  "description": "An interactive trainer to learn the most common HTML tags. Write code, see a live preview, and get instant feedback powered by AI.",
+  "requestFramePermissions": []
+}
